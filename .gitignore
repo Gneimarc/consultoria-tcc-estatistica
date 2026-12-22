@@ -1,0 +1,4 @@
+# Saídas geradas pelos roteiros de análise (tabelas e figuras)
+**/saidas/
+__pycache__/
+.venv/
